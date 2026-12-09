@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.1.21"
+kotlin = "2.4.21"
 
 [libraries]
 jackson-dataformat-toml = "com.fasterxml.jackson.dataformat:jackson-dataformat-toml:2.15.0-rc1"

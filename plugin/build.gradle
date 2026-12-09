@@ -35,6 +35,12 @@ kotlin {
     jvmToolchain(11)
 }
 
+tasks.withType(Test).configureEach {
+    javaLauncher = javaToolchains.launcherFor {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
 tasks.named('shadowJar', com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar) {
     mergeServiceFiles()
     relocate 'com.fasterxml.jackson', "shadow.com.fasterxml.jackson"
